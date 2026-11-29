@@ -194,9 +194,9 @@ const toiletDayImage = (filename: string, width: number, height: number) => {
 
 // ── Gallery items data (each tagged with a category) ─────────────────────────
 const galleryItems: GalleryItem[] = [
-  { type: "single", image: toilet5, ...toiletDayImage("toilet5", 1920, 1080), title: "World Toilet Day", category: "World Toilet Day" },
-  { type: "single", image: toilet6, ...toiletDayImage("toilet6", 607, 1080), title: "World Toilet Day", category: "World Toilet Day" },
-  { type: "single", image: toilet7, ...toiletDayImage("toilet7", 1080, 607), title: "World Toilet Day", category: "World Toilet Day" },
+  { type: "single", image: toilet5, ...toiletDayImage("toilet5", 1920, 1080), title: "World Toilet Day 2026", category: "World Toilet Day" },
+  { type: "single", image: toilet6, ...toiletDayImage("toilet6", 607, 1080), title: "World Toilet Day 2026", category: "World Toilet Day" },
+  { type: "single", image: toilet7, ...toiletDayImage("toilet7", 1080, 607), title: "World Toilet Day 2026", category: "World Toilet Day" },
 
   {
   type: "single",
@@ -214,7 +214,7 @@ const galleryItems: GalleryItem[] = [
   title: "Prime Environment Cleaners Network Association (PECNA) Award Night",
   category: "Prime Environment Cleaners Network Association (PECNA) Award Night",
   }, 
-  { type: "single", image: toilet1, ...toiletDayImage("toilet1", 1920, 1080), title: "World Toilet Day", category: "World Toilet Day" },
+  { type: "single", image: toilet1, ...toiletDayImage("toilet1", 1920, 1080), title: "World Toilet Day 2026", category: "World Toilet Day" },
   {
   type: "single",
   mediaType: "video",
@@ -232,10 +232,10 @@ const galleryItems: GalleryItem[] = [
   title: "Upholstery",
   category: "Upholstery Cleaning",
   },
-  { type: "single", image: toilet2, ...toiletDayImage("toilet2", 1920, 1080), title: "World Toilet Day", category: "World Toilet Day" },
+  { type: "single", image: toilet2, ...toiletDayImage("toilet2", 1920, 1080), title: "World Toilet Day 2026", category: "World Toilet Day" },
   { type: "single", image: after, title: "Office Cleaning", category: "Space Care" },
-  { type: "single", image: toilet3, ...toiletDayImage("toilet3", 1920, 1080), title: "World Toilet Day", category: "World Toilet Day" },
-  { type: "single", image: toilet4, ...toiletDayImage("toilet4", 1920, 1080), title: "World Toilet Day", category: "World Toilet Day" },
+  { type: "single", image: toilet3, ...toiletDayImage("toilet3", 1920, 1080), title: "World Toilet Day 2026", category: "World Toilet Day" },
+  { type: "single", image: toilet4, ...toiletDayImage("toilet4", 1920, 1080), title: "World Toilet Day 2026", category: "World Toilet Day" },
   { type: "single", image: after2, title: "Residential Cleaning", category: "Space Care" },
   //  { type: "single", image: yaz10, title: "(EHCON) The Environmental Health Council of Nigeria", category: "(EHCON) The Environmental Health Council of Nigeria" },
   { type: "single", image: after1, title: "Compound Maintenance", category: "Church Cleaning Charity Project" },
@@ -250,10 +250,10 @@ const galleryItems: GalleryItem[] = [
    { type: "single", image: yaz6, title: "(EHCON) The Environmental Health Council of Nigeria", category: "(EHCON) The Environmental Health Council of Nigeria" },
   { type: "single", image: postConstruction2, title: "Post Construction Cleaning", category: "Post Construction" },
   { type: "single", image: teamAtwork2, title: "Space Care", category: "Space Care" },
-  { type: "single", image: toilet8, ...toiletDayImage("toilet8", 1080, 607), title: "World Toilet Day", category: "World Toilet Day" },
-  { type: "single", image: toilet9, ...toiletDayImage("toilet9", 607, 1080), title: "World Toilet Day", category: "World Toilet Day" },
-  { type: "single", image: toilet10, ...toiletDayImage("toilet10", 1080, 607), title: "World Toilet Day", category: "World Toilet Day" },
-  { type: "single", image: toilet11, ...toiletDayImage("toilet11", 1280, 720), title: "World Toilet Day", category: "World Toilet Day" },
+  { type: "single", image: toilet8, ...toiletDayImage("toilet8", 1080, 607), title: "World Toilet Day 2026", category: "World Toilet Day" },
+  { type: "single", image: toilet9, ...toiletDayImage("toilet9", 607, 1080), title: "World Toilet Day 2026", category: "World Toilet Day" },
+  { type: "single", image: toilet10, ...toiletDayImage("toilet10", 1080, 607), title: "World Toilet Day 2026", category: "World Toilet Day" },
+  { type: "single", image: toilet11, ...toiletDayImage("toilet11", 1280, 720), title: "World Toilet Day 2026", category: "World Toilet Day" },
   { type: "single", image: yaz5, title: "(EHCON) The Environmental Health Council of Nigeria", category: "(EHCON) The Environmental Health Council of Nigeria" },
   { type: "single", image: postConstruction1, title: "Post Construction Cleaning", category: "Post Construction" },
   { type: "single", image: fumigation3, title: "Fumigation", category: "Fumigation" },
