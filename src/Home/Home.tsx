@@ -248,7 +248,7 @@ const Home = () => {
     <div className="w-full bg-white flex flex-col gap-6 pb-16 sm:gap-8 sm:pb-20 lg:gap-10">
 
       <SEO
-        title="So-nyah Cleaners | Professional Cleaning Services in Nigeria"
+        title="Top Cleaning Services in Nigeria"
         description="So-nyah Cleaners provides professional residential, commercial, post-construction, fumigation and facility management services in Nigeria."
       />
 
